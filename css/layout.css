@@ -1,0 +1,70 @@
+
+/* Шапка сайта */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: #ffffff;
+    border-bottom: 1px solid #ECE1D4;
+}
+
+.site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    min-height: 72px;
+    padding: 10px 32px;
+}
+
+/* Логотип */
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #2B2420;
+    font-weight: 600;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.logo__mark {
+    width: 34px;
+    height: 34px;
+}
+
+.logo__x {
+    color: #DE6A22;
+    padding: 0 2px;
+}
+
+/* Навигация */
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.nav__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    color: #2B2420;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.nav__link:hover {
+    background: #FDEEE1;
+}
+
+.nav__link--active {
+    background: #FDEEE1;
+    color: #B4511A;
+}
