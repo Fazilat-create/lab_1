@@ -1,0 +1,39 @@
+
+/* Базовые настройки страницы */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* Основные элементы страницы */
+
+header,
+main,
+footer {
+    padding: 20px;
+}
+
+/* Заголовки */
+
+h1,
+h2 {
+    margin-top: 0;
+}
+
+/* Нижняя часть страницы */
+
+footer {
+    color: #666666;
+    font-size: 14px;
+}
+
