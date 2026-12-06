@@ -63,10 +63,65 @@
                         </span>
                     </div>
                 </div>
-        
+
+                 <!-- Декор: гистограмма, кубик, монета и формула вероятности -->
                 <div class="hero__art" aria-hidden="true">
-                    <!-- Иллюстрация будет добавлена отдельно -->
+                    <svg
+                        class="hero__illustration"
+                        viewBox="0 0 520 380"
+                        xmlns="http://www.w3.org/2000/svg"
+                        role="img"
+                    >
+                        <!-- Фон -->
+                        <rect x="25" y="20" width="470" height="340" rx="28" fill="#FFF4EC"/>
+                
+                        <!-- Карточка с графиком -->
+                        <rect x="55" y="55" width="260" height="205" rx="18" fill="#FFFFFF"/>
+                        <path d="M90 210 V95 M90 210 H285" stroke="#D8D8D8" stroke-width="2"/>
+                
+                        <path d="M90 175 L130 145 L170 160 L210 105 L250 125 L285 80"
+                              fill="none" stroke="#DE6A22" stroke-width="5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                
+                        <circle cx="130" cy="145" r="5" fill="#DE6A22"/>
+                        <circle cx="210" cy="105" r="5" fill="#DE6A22"/>
+                        <circle cx="285" cy="80" r="5" fill="#DE6A22"/>
+                
+                        <rect x="110" y="225" width="25" height="12" rx="4" fill="#F6C49F"/>
+                        <rect x="150" y="215" width="25" height="22" rx="4" fill="#F6C49F"/>
+                        <rect x="190" y="195" width="25" height="42" rx="4" fill="#DE6A22"/>
+                        <rect x="230" y="180" width="25" height="57" rx="4" fill="#F6C49F"/>
+                
+                        <!-- Формула вероятности -->
+                        <rect x="345" y="65" width="120" height="85" rx="16" fill="#FFFFFF"/>
+                        <text x="405" y="98" text-anchor="middle" font-size="16"
+                              fill="#777777" font-family="Arial">Вероятность</text>
+                        <text x="405" y="128" text-anchor="middle" font-size="23"
+                              font-weight="bold" fill="#DE6A22"
+                              font-family="Arial">P(A) = m/n</text>
+                
+                        <!-- Игральный кубик -->
+                        <g transform="translate(345 195) rotate(10 45 45)">
+                            <rect width="90" height="90" rx="17" fill="#DE6A22"/>
+                            <g fill="#FFFFFF">
+                                <circle cx="25" cy="25" r="7"/>
+                                <circle cx="65" cy="25" r="7"/>
+                                <circle cx="45" cy="45" r="7"/>
+                                <circle cx="25" cy="65" r="7"/>
+                                <circle cx="65" cy="65" r="7"/>
+                            </g>
+                        </g>
+                
+                        <!-- Монета -->
+                        <circle cx="145" cy="305" r="32" fill="#F5C36B"/>
+                        <circle cx="145" cy="305" r="24" fill="none"
+                                stroke="#FFFFFF" stroke-width="2"/>
+                        <text x="145" y="314" text-anchor="middle"
+                              font-size="25" font-weight="bold"
+                              fill="#FFFFFF" font-family="Arial">?</text>
+                    </svg>
                 </div>
+
         
             </div>
         </section>
