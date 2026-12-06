@@ -178,6 +178,68 @@
     color: #2B2420;
 }
 
+/* Каталог тем курса */
+
+.courses {
+    padding: 64px 0;
+}
+
+.courses__description {
+    max-width: 600px;
+    color: #6B5E55;
+}
+
+.courses__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.quarter-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px;
+    background: #FFFFFF;
+    border: 1px solid #ECE1D4;
+    border-radius: 18px;
+}
+
+.quarter-card__number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font-weight: 700;
+}
+
+.quarter-card__label {
+    margin: 0 0 6px;
+    color: #9A6B4E;
+    font-size: 14px;
+}
+
+.quarter-card h3 {
+    margin: 0 0 8px;
+    color: #2B2420;
+}
+
+.quarter-card p {
+    color: #6B5E55;
+}
+
+.quarter-card__status {
+    display: inline-block;
+    margin-top: 8px;
+    color: #9A6B4E;
+    font-size: 13px;
+}
+
 .announcement-card__content p:last-child {
     margin-bottom: 0;
     color: #6B5E55;
