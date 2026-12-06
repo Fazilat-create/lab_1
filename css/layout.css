@@ -124,3 +124,8 @@
     flex: 1 1 45%;
     max-width: 440px;
 }
+.hero__illustration {
+    display: block;
+    width: 100%;
+    height: auto;
+}
