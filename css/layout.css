@@ -129,3 +129,56 @@
     width: 100%;
     height: auto;
 }
+/* Объявления */
+
+.announcements {
+    padding: 48px 0;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+    font-size: 32px;
+}
+
+.announcement-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px;
+    background: #FFF4EC;
+    border: 1px solid #F3DDCC;
+    border-radius: 18px;
+}
+
+.announcement-card__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #DE6A22;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+
+.announcement-card__date {
+    margin: 0 0 8px;
+    color: #9A6B4E;
+    font-size: 14px;
+}
+
+.announcement-card__content h3 {
+    margin: 0 0 8px;
+    color: #2B2420;
+}
+
+.announcement-card__content p:last-child {
+    margin-bottom: 0;
+    color: #6B5E55;
+}
