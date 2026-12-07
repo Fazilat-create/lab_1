@@ -310,3 +310,33 @@
     color: #B4511A;
     font-weight: 700;
 }
+/* Подвал сайта */
+
+.site-footer {
+    padding: 28px 0;
+    border-top: 1px solid #ECE1D4;
+    background: #FFFFFF;
+}
+
+.site-footer__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.site-footer__copyright {
+    margin: 0;
+    color: #6B5E55;
+    font-size: 14px;
+}
+
+.site-footer__link {
+    color: #B4511A;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.site-footer__link:hover {
+    text-decoration: underline;
+}
