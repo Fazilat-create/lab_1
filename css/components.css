@@ -1,0 +1,17 @@
+/* Карточки четвертей */
+
+.quarter-card {
+    padding: 28px;
+    background: #FFFFFF;
+    border: 1px solid #ECE1D4;
+    border-radius: 18px;
+}
+
+.quarter-card h3 {
+    margin-top: 0;
+    color: #2B2420;
+}
+
+.quarter-card p {
+    color: #6B5E55;
+}
