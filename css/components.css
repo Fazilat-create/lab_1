@@ -15,3 +15,25 @@
 .quarter-card p {
     color: #6B5E55;
 }
+/* Кнопки */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 0 24px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.btn--primary {
+    background: #DE6A22;
+    color: #FFFFFF;
+}
+
+.btn--primary:hover {
+    background: #B4511A;
+}
