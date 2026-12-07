@@ -15,12 +15,11 @@ body {
     background-color: #ffffff;
 }
 
-/* Основные элементы страницы */
+/* Контейнер для содержимого */
 
-header,
-main,
-footer {
-    padding: 20px;
+.container {
+    width: min(1200px, calc(100% - 48px));
+    margin-inline: auto;
 }
 
 /* Заголовки */
@@ -36,4 +35,3 @@ footer {
     color: #666666;
     font-size: 14px;
 }
-
