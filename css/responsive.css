@@ -1,0 +1,70 @@
+/* Адаптация для планшетов */
+
+@media (max-width: 900px) {
+    .hero__inner {
+        gap: 24px;
+    }
+
+    .hero__title {
+        font-size: 44px;
+    }
+
+    .about__inner {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}
+
+/* Адаптация для телефонов */
+
+@media (max-width: 600px) {
+    .site-header__inner {
+        justify-content: center;
+        padding: 12px 16px;
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .nav__link {
+        padding: 0 10px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding-top: 40px;
+        padding-bottom: 32px;
+    }
+
+    .hero__inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero__title {
+        font-size: 38px;
+    }
+
+    .hero__lead {
+        font-size: 17px;
+    }
+
+    .hero__art {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .about {
+        padding: 48px 0;
+    }
+
+    .about__title {
+        font-size: 30px;
+    }
+
+    .site-footer__inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
