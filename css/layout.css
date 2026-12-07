@@ -244,3 +244,69 @@
     margin-bottom: 0;
     color: #6B5E55;
 }
+/* О проекте */
+
+.about {
+    padding: 72px 0;
+    background: #FFF8F2;
+}
+
+.about__inner {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 64px;
+}
+
+.about__title {
+    max-width: 600px;
+    font-size: 36px;
+    line-height: 1.2;
+    color: #2B2420;
+}
+
+.about__intro {
+    color: #B4511A;
+    font-size: 19px;
+}
+
+.about__text p {
+    color: #6B5E55;
+}
+
+.features {
+    margin: 0;
+    padding: 28px;
+    list-style: none;
+    background: #FFFFFF;
+    border: 1px solid #ECE1D4;
+    border-radius: 18px;
+}
+
+.features__title {
+    margin-bottom: 20px;
+    font-weight: 700;
+    font-size: 19px;
+    color: #2B2420;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    color: #6B5E55;
+}
+
+.feature__mark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font-weight: 700;
+}
