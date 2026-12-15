@@ -9,6 +9,7 @@ const grid = document.querySelector('.courses__grid');
 
 const search = document.getElementById('topics-search');
 const sort = document.getElementById('topics-sort');
+const sortControl = document.getElementById('sort-control');
 const refresh = document.getElementById('topics-refresh');
 const info = document.getElementById('topics-info');
 
@@ -69,6 +70,7 @@ function normalize(text) {
 
 function renderTopics() {
     const query = normalize(search.value);
+    sortControl.hidden = query === '';
 
     // При поиске скрываем карточки четвертей
 
@@ -104,7 +106,7 @@ function renderTopics() {
 
     // Сортировка
 
-    if (sort.value === 'alphabet') {
+    if (query !== '' && sort.value === 'alphabet') {
         filtered.sort((a, b) => a.title.localeCompare(b.title, 'ru'));
     } else {
         filtered.sort((a, b) =>
