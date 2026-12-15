@@ -1,37 +1,97 @@
 
+/* Цветовая палитра и шрифт */
+
+:root {
+    --accent: #DE6A22;
+    --accent-dark: #B4511A;
+    --accent-light: #FDEEE1;
+
+    --peach: #F8D3B3;
+    --peach-soft: #FFF4EC;
+    --bg-soft: #FFF8F2;
+    --surface: #FFFFFF;
+
+    --text: #2B2420;
+    --muted: #6B5E55;
+    --label: #9A6B4E;
+
+    --border: #ECE1D4;
+    --border-warm: #F3DDCC;
+
+    --font-body: Arial, sans-serif;
+    --container-width: 1200px;
+}
+
+
 /* Базовые настройки страницы */
 
-* {
+*, *::before, *::after {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
 }
 
 body {
     margin: 0;
     padding: 0;
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
     font-size: 16px;
     line-height: 1.5;
-    color: #333333;
-    background-color: #ffffff;
+    color: var(--text);
+    background-color: var(--surface);
 }
+
 
 /* Контейнер для содержимого */
 
 .container {
-    width: min(1200px, calc(100% - 48px));
+    width: min(var(--container-width), calc(100% - 48px));
     margin-inline: auto;
 }
 
+
 /* Заголовки */
 
-h1,
-h2 {
+h1, h2 {
     margin-top: 0;
 }
+
+
+/* Надписи над заголовками */
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: var(--accent-dark);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+
+/* Выделение элементов при навигации с клавиатуры */
+
+:focus-visible {
+    outline: 2px solid var(--accent-dark);
+    outline-offset: 4px;
+}
+
 
 /* Нижняя часть страницы */
 
 footer {
-    color: #666666;
+    color: var(--muted);
     font-size: 14px;
+}
+
+
+/* Отключение плавной прокрутки при соответствующей настройке устройства */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }
