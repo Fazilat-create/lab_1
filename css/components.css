@@ -34,6 +34,27 @@
     color: #FFFFFF;
 }
 
+.quarter-card {
+    cursor: pointer;
+}
+
+button.quarter-card__status {
+    background: transparent;
+    border: none;
+    font: inherit;
+    color: #b4511a;
+    cursor: pointer;
+}
+
+.quarter-card--active {
+    border-color: #de6a22;
+    background: #fdefe3;
+}
+
+.course-topics {
+    margin-top: 24px;
+}
+
 .btn--primary:hover {
     background: #B4511A;
 }
