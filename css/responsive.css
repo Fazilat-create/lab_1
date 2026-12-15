@@ -1,6 +1,9 @@
 /* Адаптация для планшетов */
 
 @media (max-width: 900px) {
+
+    /* Приветственный блок */
+
     .hero__inner {
         gap: 24px;
     }
@@ -9,15 +12,27 @@
         font-size: 44px;
     }
 
+    /* Карточки четвертей */
+
+    .courses__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* О проекте */
+
     .about__inner {
         grid-template-columns: 1fr;
         gap: 32px;
     }
 }
 
+
 /* Адаптация для телефонов */
 
 @media (max-width: 600px) {
+
+    /* Шапка и навигация */
+
     .site-header__inner {
         justify-content: center;
         padding: 12px 16px;
@@ -31,6 +46,8 @@
         padding: 0 10px;
         font-size: 14px;
     }
+
+    /* Приветственный блок */
 
     .hero {
         padding-top: 40px;
@@ -55,6 +72,33 @@
         max-width: 100%;
     }
 
+    /* Карточки четвертей */
+
+    .courses__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quarter-card {
+        padding: 16px;
+    }
+
+    /* Оглавление */
+
+    .course-topics {
+        padding: 16px;
+    }
+
+    .course-topics__title {
+        font-size: 20px;
+    }
+
+    .course-topics__list li {
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    /* О проекте */
+
     .about {
         padding: 48px 0;
     }
@@ -62,6 +106,8 @@
     .about__title {
         font-size: 30px;
     }
+
+    /* Подвал */
 
     .site-footer__inner {
         flex-direction: column;
