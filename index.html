@@ -162,7 +162,19 @@
                         и проверяй, насколько хорошо ты усвоил каждую тему.
                     </p>
                 </div>
-        
+
+                <div class="courses__controls">
+                    <input class="courses__search" id="topics-search" type="search"
+                           placeholder="Поиск по всему учебнику..."
+                           aria-label="Поиск по всему учебнику">
+                
+                    <button class="courses__refresh" id="topics-refresh" type="button">
+                        ↻ Обновить
+                    </button>
+                </div>
+                
+                <p class="courses__info" id="topics-info" aria-live="polite"></p>
+                
                 <div class="courses__grid">
         
                     <article class="quarter-card" data-quarter="1">
@@ -221,7 +233,19 @@
                 
                 <div class="course-topics" id="course-topics" hidden>
                     <h3 class="course-topics__title" id="topics-title">Темы четверти</h3>
-                    <p id="topics-status">Загрузка тем...</p>
+                
+                    <div class="course-topics__toolbar">
+                        <p id="topics-status" aria-live="polite"></p>
+                
+                        <label>
+                            Сортировка:
+                            <select class="course-topics__sort" id="topics-sort">
+                                <option value="program">По программе</option>
+                                <option value="alphabet">По алфавиту</option>
+                            </select>
+                        </label>
+                    </div>
+                
                     <ol class="course-topics__list" id="topics-list"></ol>
                 </div>
                 
