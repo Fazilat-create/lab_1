@@ -5,8 +5,8 @@
     position: sticky;
     top: 0;
     z-index: 20;
-    background: #ffffff;
-    border-bottom: 1px solid #ECE1D4;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
 }
 
 .site-header__inner {
@@ -16,8 +16,9 @@
     flex-wrap: wrap;
     gap: 8px 24px;
     min-height: 72px;
-    padding: 10px 32px;
+    padding: 10px 0;
 }
+
 
 /* Логотип */
 
@@ -25,7 +26,7 @@
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    color: #2B2420;
+    color: var(--text);
     font-weight: 600;
     font-size: 17px;
     text-decoration: none;
@@ -37,9 +38,10 @@
 }
 
 .logo__x {
-    color: #DE6A22;
+    color: var(--accent);
     padding: 0 2px;
 }
+
 
 /* Навигация */
 
@@ -55,25 +57,25 @@
     min-height: 44px;
     padding: 0 16px;
     border-radius: 999px;
-    color: #2B2420;
+    color: var(--text);
     font-size: 16px;
     text-decoration: none;
 }
 
 .nav__link:hover {
-    background: #FDEEE1;
+    background: var(--accent-light);
 }
 
 .nav__link--active {
-    background: #FDEEE1;
-    color: #B4511A;
+    background: var(--accent-light);
+    color: var(--accent-dark);
 }
+
 
 /* Приветственный блок */
 
 .hero {
-    padding-top: 64px;
-    padding-bottom: 48px;
+    padding: 56px 0 40px;
 }
 
 .hero__inner {
@@ -88,22 +90,24 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 22px;
+    gap: 18px;
 }
 
 .hero__title {
+    margin: 0;
     font-size: clamp(36px, 5.6vw, 64px);
     line-height: 1.08;
     letter-spacing: -0.025em;
 }
 
 .hero__title span {
-    color: #DE6A22;
+    color: var(--accent);
 }
 
 .hero__lead {
     max-width: 34em;
-    color: #6B5E55;
+    margin: 0;
+    color: var(--muted);
     font-size: 20px;
 }
 
@@ -111,29 +115,29 @@
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 16px 24px;
+    gap: 12px 24px;
     padding-top: 6px;
 }
 
 .hero__note {
-    color: #6B5E55;
+    color: var(--muted);
     font-size: 15px;
 }
 
 .hero__art {
     flex: 1 1 45%;
     max-width: 440px;
+    min-width: 0;
 }
+
 .hero__illustration {
     display: block;
     width: 100%;
     height: auto;
 }
-/* Объявления */
 
-.announcements {
-    padding: 48px 0;
-}
+
+/* Заголовки разделов */
 
 .section-heading {
     margin-bottom: 24px;
@@ -144,13 +148,20 @@
     font-size: 32px;
 }
 
+
+/* Объявления */
+
+.announcements {
+    padding: 24px 0 32px;
+}
+
 .announcement-card {
     display: flex;
     align-items: flex-start;
     gap: 20px;
     padding: 24px;
-    background: #FFF4EC;
-    border: 1px solid #F3DDCC;
+    background: var(--peach-soft);
+    border: 1px solid var(--border-warm);
     border-radius: 18px;
 }
 
@@ -162,31 +173,38 @@
     width: 44px;
     height: 44px;
     border-radius: 12px;
-    background: #DE6A22;
-    color: #FFFFFF;
+    background: var(--accent);
+    color: var(--surface);
     font-size: 24px;
 }
 
 .announcement-card__date {
     margin: 0 0 8px;
-    color: #9A6B4E;
+    color: var(--label);
     font-size: 14px;
 }
 
 .announcement-card__content h3 {
     margin: 0 0 8px;
-    color: #2B2420;
+    color: var(--text);
 }
+
+.announcement-card__content p:last-child {
+    margin: 0;
+    color: var(--muted);
+}
+
 
 /* Каталог тем курса */
 
 .courses {
-    padding: 64px 0;
+    padding: 40px 0 56px;
 }
 
 .courses__description {
-    max-width: 600px;
-    color: #6B5E55;
+    max-width: 680px;
+    margin: 12px 0 0;
+    color: var(--muted);
 }
 
 .courses__grid {
@@ -195,91 +213,46 @@
     gap: 16px;
 }
 
-.quarter-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    padding: 24px;
-    background: #FFFFFF;
-    border: 1px solid #ECE1D4;
-    border-radius: 18px;
-}
 
-.quarter-card__number {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 48px;
-    height: 48px;
-    border-radius: 14px;
-    background: #FDEEE1;
-    color: #B4511A;
-    font-weight: 700;
-}
-
-.quarter-card__label {
-    margin: 0 0 6px;
-    color: #9A6B4E;
-    font-size: 14px;
-}
-
-.quarter-card h3 {
-    margin: 0 0 8px;
-    color: #2B2420;
-}
-
-.quarter-card p {
-    color: #6B5E55;
-}
-
-.quarter-card__status {
-    display: inline-block;
-    margin-top: 8px;
-    color: #9A6B4E;
-    font-size: 13px;
-}
-
-.announcement-card__content p:last-child {
-    margin-bottom: 0;
-    color: #6B5E55;
-}
 /* О проекте */
 
 .about {
-    padding: 72px 0;
-    background: #FFF8F2;
+    padding: 56px 0;
+    background: var(--bg-soft);
 }
 
 .about__inner {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
     align-items: center;
-    gap: 64px;
+    gap: 48px;
 }
 
 .about__title {
     max-width: 600px;
     font-size: 36px;
     line-height: 1.2;
-    color: #2B2420;
-}
-
-.about__intro {
-    color: #B4511A;
-    font-size: 19px;
+    color: var(--text);
 }
 
 .about__text p {
-    color: #6B5E55;
+    color: var(--muted);
 }
+
+.about__text .about__intro {
+    color: var(--accent-dark);
+    font-size: 19px;
+}
+
+
+/* Возможности учебника */
 
 .features {
     margin: 0;
     padding: 28px;
     list-style: none;
-    background: #FFFFFF;
-    border: 1px solid #ECE1D4;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 18px;
 }
 
@@ -287,7 +260,7 @@
     margin-bottom: 20px;
     font-weight: 700;
     font-size: 19px;
-    color: #2B2420;
+    color: var(--text);
 }
 
 .feature {
@@ -295,7 +268,7 @@
     align-items: center;
     gap: 12px;
     margin-top: 16px;
-    color: #6B5E55;
+    color: var(--muted);
 }
 
 .feature__mark {
@@ -306,16 +279,18 @@
     width: 36px;
     height: 36px;
     border-radius: 10px;
-    background: #FDEEE1;
-    color: #B4511A;
+    background: var(--accent-light);
+    color: var(--accent-dark);
     font-weight: 700;
 }
+
+
 /* Подвал сайта */
 
 .site-footer {
     padding: 28px 0;
-    border-top: 1px solid #ECE1D4;
-    background: #FFFFFF;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
 }
 
 .site-footer__inner {
@@ -327,12 +302,12 @@
 
 .site-footer__copyright {
     margin: 0;
-    color: #6B5E55;
+    color: var(--muted);
     font-size: 14px;
 }
 
 .site-footer__link {
-    color: #B4511A;
+    color: var(--accent-dark);
     font-size: 14px;
     text-decoration: none;
 }
