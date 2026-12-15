@@ -1,21 +1,151 @@
 /* Карточки четвертей */
 
 .quarter-card {
-    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
     background: #FFFFFF;
     border: 1px solid #ECE1D4;
     border-radius: 18px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.quarter-card:hover {
+    border-color: #DE6A22;
+}
+
+.quarter-card--active {
+    background: #FFF4EC;
+    border-color: #DE6A22;
+}
+
+.quarter-card__number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.quarter-card--active .quarter-card__number {
+    background: #DE6A22;
+    color: #FFFFFF;
+}
+
+.quarter-card__label {
+    margin: 0 0 8px;
+    color: #9A6B4E;
+    font-size: 13px;
 }
 
 .quarter-card h3 {
-    margin-top: 0;
+    margin: 0 0 10px;
+    font-size: 18px;
+    line-height: 1.35;
     color: #2B2420;
 }
 
 .quarter-card p {
     color: #6B5E55;
 }
-/* Кнопки */
+
+.quarter-card > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.quarter-card__status {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.quarter-card__status::after {
+    content: "↓";
+}
+
+.quarter-card--active .quarter-card__status {
+    background: #F8D3B3;
+}
+
+.quarter-card--active .quarter-card__status::after {
+    content: "↑";
+}
+
+
+/* Оглавление четверти */
+
+.course-topics {
+    margin-top: 24px;
+    padding: 28px;
+    border: 1px solid #ECE1D4;
+    border-radius: 18px;
+    background: #FFFFFF;
+}
+
+.course-topics__title {
+    margin: 0 0 8px;
+    font-size: 24px;
+    color: #2B2420;
+}
+
+#topics-status {
+    margin: 0 0 20px;
+    font-size: 14px;
+    color: #6B5E55;
+}
+
+.course-topics__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: topic;
+}
+
+.course-topics__list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 0;
+    border-top: 1px solid #ECE1D4;
+    counter-increment: topic;
+}
+
+.course-topics__list li::before {
+    content: counter(topic, decimal-leading-zero);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+/* Основные кнопки */
 
 .btn {
     display: inline-flex;
@@ -32,27 +162,6 @@
 .btn--primary {
     background: #DE6A22;
     color: #FFFFFF;
-}
-
-.quarter-card {
-    cursor: pointer;
-}
-
-button.quarter-card__status {
-    background: transparent;
-    border: none;
-    font: inherit;
-    color: #b4511a;
-    cursor: pointer;
-}
-
-.quarter-card--active {
-    border-color: #de6a22;
-    background: #fdefe3;
-}
-
-.course-topics {
-    margin-top: 24px;
 }
 
 .btn--primary:hover {
