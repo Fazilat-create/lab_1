@@ -3,6 +3,7 @@ const API_KEY = 'sb_publishable_DAvkME6d98e16zt2YRxccw_7zHhVDuR';
 
 async function loadTopics() {
     const response = await fetch(API_URL + 'topics?select=*&order=id.asc', {
+        cache: 'no-store',
         headers: {
             apikey: API_KEY
         }
