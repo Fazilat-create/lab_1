@@ -163,6 +163,99 @@
     background: #DE6A22;
     color: #FFFFFF;
 }
+/* Управление темами */
+
+.courses__controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.courses__search {
+    flex: 1 1 240px;
+    min-width: 0;
+    padding: 14px 18px;
+    border: 1px solid #ECE1D4;
+    border-radius: 12px;
+    background: #FFFFFF;
+    font: inherit;
+}
+
+.courses__search:focus {
+    outline: 2px solid #DE6A22;
+    outline-offset: 1px;
+}
+
+.courses__refresh {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #FDEEE1;
+    color: #B4511A;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.courses__refresh:hover {
+    background: #F8D3B3;
+}
+
+.courses__refresh:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.courses__info {
+    margin: 0 0 24px;
+    color: #6B5E55;
+    font-size: 14px;
+}
+
+
+/* Сортировка */
+
+.course-topics__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.course-topics__toolbar #topics-status {
+    margin: 0;
+}
+
+.course-topics__sort {
+    padding: 10px 12px;
+    border: 1px solid #ECE1D4;
+    border-radius: 10px;
+    background: #FFFFFF;
+    font: inherit;
+    cursor: pointer;
+}
+
+
+/* Номер четверти в результатах поиска */
+
+.course-topics__quarter {
+    display: block;
+    margin-bottom: 4px;
+    color: #B4511A;
+    font-size: 13px;
+}
+
+
+/* Скрытие блоков */
+
+.courses__grid[hidden],
+.course-topics[hidden] {
+    display: none;
+}
 
 .btn--primary:hover {
     background: #B4511A;
