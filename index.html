@@ -165,50 +165,62 @@
         
                 <div class="courses__grid">
         
-                    <article class="quarter-card">
+                    <article class="quarter-card" data-quarter="1">
                         <span class="quarter-card__number">01</span>
                         <div>
                             <p class="quarter-card__label">Первая четверть</p>
                             <h3>Основы статистики</h3>
                             <p>Знакомство с данными, таблицами и диаграммами.</p>
                         </div>
-                        <span class="quarter-card__status">Материалы готовятся</span>
+                        <button class="quarter-card__status" type="button"
+                                aria-controls="course-topics" aria-expanded="false">
+                            Показать темы
+                        </button>
                     </article>
         
-                    <article class="quarter-card">
+                    <article class="quarter-card" data-quarter="2">
                         <span class="quarter-card__number">02</span>
                         <div>
                             <p class="quarter-card__label">Вторая четверть</p>
                             <h3>Случайные события</h3>
                             <p>Изучение случайных событий и их характеристик.</p>
                         </div>
-                        <span class="quarter-card__status">Материалы готовятся</span>
+                        <button class="quarter-card__status" type="button"
+                                aria-controls="course-topics" aria-expanded="false">
+                            Показать темы
+                        </button>
                     </article>
         
-                    <article class="quarter-card">
+                    <article class="quarter-card" data-quarter="3">
                         <span class="quarter-card__number">03</span>
                         <div>
                             <p class="quarter-card__label">Третья четверть</p>
                             <h3>Вероятность событий</h3>
                             <p>Способы вычисления вероятности и решение задач.</p>
                         </div>
-                        <span class="quarter-card__status">Материалы готовятся</span>
+                        <button class="quarter-card__status" type="button"
+                                aria-controls="course-topics" aria-expanded="false">
+                            Показать темы
+                        </button>
                     </article>
         
-                    <article class="quarter-card">
+                    <article class="quarter-card" data-quarter="4">
                         <span class="quarter-card__number">04</span>
                         <div>
                             <p class="quarter-card__label">Четвёртая четверть</p>
                             <h3>Практика и обобщение</h3>
                             <p>Закрепление изученного и применение знаний.</p>
                         </div>
-                        <span class="quarter-card__status">Материалы готовятся</span>
+                        <button class="quarter-card__status" type="button"
+                                aria-controls="course-topics" aria-expanded="false">
+                            Показать темы
+                        </button>
                     </article>
         
                 </div>
                 
-                <div class="course-topics">
-                    <h3 class="course-topics__title">Темы первой четверти</h3>
+                <div class="course-topics" id="course-topics" hidden>
+                    <h3 class="course-topics__title" id="topics-title">Темы четверти</h3>
                     <p id="topics-status">Загрузка тем...</p>
                     <ol class="course-topics__list" id="topics-list"></ol>
                 </div>
