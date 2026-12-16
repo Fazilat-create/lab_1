@@ -9,11 +9,15 @@
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
 </head>
-<body>
+<body id="top">
     
     <!-- Шапка сайта -->
-    <header class="site-header" id="top">
+    <header class="site-header">
         <div class="container site-header__inner">
     
             <a class="logo" href="index.html">
@@ -175,60 +179,81 @@
                 
                 <p class="courses__info" id="topics-info" aria-live="polite"></p>
                 
+                
                 <div class="courses__grid">
-        
+                
                     <article class="quarter-card" data-quarter="1">
-                        <span class="quarter-card__number">01</span>
-                        <div>
+                        <div class="quarter-card__header">
+                            <span class="quarter-card__number">I</span>
+                            <img class="quarter-card__icon" src="assets/icons/sets.svg" alt="">
+                        </div>
+                
+                        <div class="quarter-card__body">
                             <p class="quarter-card__label">Первая четверть</p>
-                            <h3>Основы статистики</h3>
-                            <p>Знакомство с данными, таблицами и диаграммами.</p>
+                            <h3 class="quarter-card__title">Множества и случайные опыты</h3>
+                            <p class="quarter-card__description">Множества, операции над ними и случайные опыты.</p>
                         </div>
+                
                         <button class="quarter-card__status" type="button"
                                 aria-controls="course-topics" aria-expanded="false">
                             Показать темы
                         </button>
                     </article>
-        
+                
                     <article class="quarter-card" data-quarter="2">
-                        <span class="quarter-card__number">02</span>
-                        <div>
+                        <div class="quarter-card__header">
+                            <span class="quarter-card__number">II</span>
+                            <img class="quarter-card__icon" src="assets/icons/chart.svg" alt="">
+                        </div>
+                
+                        <div class="quarter-card__body">
                             <p class="quarter-card__label">Вторая четверть</p>
-                            <h3>Случайные события</h3>
-                            <p>Изучение случайных событий и их характеристик.</p>
+                            <h3 class="quarter-card__title">Вероятность и анализ данных</h3>
+                            <p class="quarter-card__description">Вероятности событий и рассеивание числовых данных.</p>
                         </div>
+                
                         <button class="quarter-card__status" type="button"
                                 aria-controls="course-topics" aria-expanded="false">
                             Показать темы
                         </button>
                     </article>
-        
+                
                     <article class="quarter-card" data-quarter="3">
-                        <span class="quarter-card__number">03</span>
-                        <div>
+                        <div class="quarter-card__header">
+                            <span class="quarter-card__number">III</span>
+                            <img class="quarter-card__icon" src="assets/icons/tree.svg" alt="">
+                        </div>
+                
+                        <div class="quarter-card__body">
                             <p class="quarter-card__label">Третья четверть</p>
-                            <h3>Вероятность событий</h3>
-                            <p>Способы вычисления вероятности и решение задач.</p>
+                            <h3 class="quarter-card__title">Деревья и логика событий</h3>
+                            <p class="quarter-card__description">Деревья, логические союзы и случайные события.</p>
                         </div>
+                
                         <button class="quarter-card__status" type="button"
                                 aria-controls="course-topics" aria-expanded="false">
                             Показать темы
                         </button>
                     </article>
-        
+                
                     <article class="quarter-card" data-quarter="4">
-                        <span class="quarter-card__number">04</span>
-                        <div>
-                            <p class="quarter-card__label">Четвёртая четверть</p>
-                            <h3>Практика и обобщение</h3>
-                            <p>Закрепление изученного и применение знаний.</p>
+                        <div class="quarter-card__header">
+                            <span class="quarter-card__number">IV</span>
+                            <img class="quarter-card__icon" src="assets/icons/events.svg" alt="">
                         </div>
+                
+                        <div class="quarter-card__body">
+                            <p class="quarter-card__label">Четвёртая четверть</p>
+                            <h3 class="quarter-card__title">Операции над событиями</h3>
+                            <p class="quarter-card__description">Формулы вероятностей и независимые события.</p>
+                        </div>
+                
                         <button class="quarter-card__status" type="button"
                                 aria-controls="course-topics" aria-expanded="false">
                             Показать темы
                         </button>
                     </article>
-        
+                
                 </div>
                 
                 <div class="course-topics" id="course-topics" hidden>
