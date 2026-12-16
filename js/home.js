@@ -129,6 +129,7 @@ function renderTopics() {
     filtered.forEach(topic => {
         const item = document.createElement('li');
         const content = document.createElement('span');
+        item.dataset.number = topic.quarter + '.' + topic.position;
 
         if (query !== '') {
             const label = document.createElement('small');
