@@ -245,7 +245,6 @@
     margin: 0;
     padding: 0;
     list-style: none;
-    counter-reset: topic;
 }
 
 .course-topics__list li {
@@ -254,11 +253,10 @@
     gap: 14px;
     padding: 14px 0;
     border-top: 1px solid var(--border);
-    counter-increment: topic;
 }
 
 .course-topics__list li::before {
-    content: counter(topic, decimal-leading-zero);
+    content: attr(data-number);
     flex-shrink: 0;
     width: 32px;
     color: var(--accent-dark);
