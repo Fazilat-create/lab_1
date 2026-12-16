@@ -52,32 +52,34 @@
 /* Номер четверти */
 
 .quarter-card__number {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    border-radius: 12px;
-    background: var(--accent-light);
     color: var(--accent-dark);
-    font-size: 21px;
+    font-size: 32px;
     font-weight: 700;
+    line-height: 1;
 }
 
-.quarter-card--active .quarter-card__number {
-    background: var(--accent-dark);
-    color: var(--surface);
+.quarter-card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.quarter-card__icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
 }
 
 
 /* Содержание карточки */
 
-.quarter-card > div {
+.quarter-card__body {
     flex: 1;
     min-width: 0;
 }
 
-.quarter-card h3 {
+.quarter-card__title {
     margin: 0 0 8px;
     color: var(--text);
     font-size: 18px;
@@ -85,13 +87,13 @@
     overflow-wrap: anywhere;
 }
 
-.quarter-card p {
+.quarter-card__description {
     margin: 0;
     color: var(--muted);
     font-size: 14px;
 }
 
-.quarter-card .quarter-card__label {
+.quarter-card__label {
     margin-bottom: 6px;
     color: var(--label);
     font-size: 13px;
