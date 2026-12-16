@@ -17,19 +17,27 @@ const list = document.getElementById('topics-list');
 const status = document.getElementById('topics-status');
 const title = document.getElementById('topics-title');
 
+let loadState = 'loading';
 
 // Загрузка данных из Supabase
 
 async function refreshTopics() {
+    loadState = 'loading';
     refresh.disabled = true;
     info.textContent = 'Загрузка данных...';
+    renderTopics();
 
     try {
         topics = await loadTopics();
+        loadState = 'ready';
+
         info.textContent = 'Всего тем в учебнике: ' + topics.length;
+
     } catch (error) {
+        loadState = 'error';
         info.textContent = 'Не удалось загрузить данные';
         console.error(error);
+
     } finally {
         refresh.disabled = false;
         renderTopics();
@@ -94,6 +102,20 @@ function renderTopics() {
 
     list.replaceChildren();
 
+    title.textContent = query !== ''
+        ? 'Результаты поиска'
+        : 'Темы ' + selectedQuarter + ' четверти';
+    
+    if (loadState === 'loading') {
+        status.textContent = 'Загрузка тем...';
+        return;
+    }
+    
+    if (loadState === 'error') {
+        status.textContent = 'Не удалось загрузить темы. Попробуйте обновить данные.';
+        return;
+    }
+
     // Фильтрация
 
     const filtered = topics.filter(topic => {
@@ -114,11 +136,7 @@ function renderTopics() {
         );
     }
 
-    // Заголовок и количество тем
-
-    title.textContent = query !== ''
-        ? 'Результаты поиска'
-        : 'Темы ' + selectedQuarter + ' четверти';
+    // Количество найденных тем
 
     status.textContent = filtered.length === 0
         ? 'Темы не найдены'
