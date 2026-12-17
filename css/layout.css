@@ -312,6 +312,33 @@
     text-decoration: none;
 }
 
+/* Страница учебной темы */
+
+.topic-page {
+    padding: 32px 0 64px;
+    min-height: 75vh;
+}
+
+.topic-page__back {
+    display: inline-block;
+    margin-bottom: 28px;
+    color: var(--accent-dark);
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.topic-page__back:hover {
+    text-decoration: underline;
+}
+
+.topic-page__title {
+    max-width: 900px;
+    margin: 12px 0 24px;
+    font-size: clamp(26px, 4vw, 42px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
 .site-footer__link:hover {
     text-decoration: underline;
 }
