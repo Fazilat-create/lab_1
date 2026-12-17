@@ -88,6 +88,10 @@
         padding: 16px;
     }
 
+    .courses__grid > .course-topics {
+        margin-top: 0;
+    }
+
     .course-topics__title {
         font-size: 20px;
     }
