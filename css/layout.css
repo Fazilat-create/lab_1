@@ -320,15 +320,22 @@
 }
 
 .topic-page__back {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     margin-bottom: 28px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: var(--accent-light);
     color: var(--accent-dark);
     font-size: 14px;
+    font-weight: 500;
     text-decoration: none;
+    transition: background-color 0.25s ease;
 }
 
 .topic-page__back:hover {
-    text-decoration: underline;
+    background: var(--peach);
 }
 
 .topic-page__title {
