@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема — Вероятность и статистика</title>
+
+    <link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body id="top">
+
+    <!-- Шапка сайта -->
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a class="logo" href="index.html">
+                <img class="logo__mark" src="assets/icons/logo.svg" alt="">
+                <span>Вероятность<span class="logo__x">×</span>Статистика</span>
+            </a>
+
+            <nav class="nav" aria-label="Основное меню">
+                <a class="nav__link" href="index.html">Главная</a>
+                <a class="nav__link nav__link--active" href="index.html#courses">Темы курса</a>
+                <a class="nav__link" href="index.html#about">О проекте</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- Содержание темы -->
+
+    <main class="topic-page">
+        <div class="container">
+
+            <a class="topic-page__back" href="index.html#courses">
+                ← Вернуться к оглавлению
+            </a>
+
+            <p class="eyebrow" id="topic-number"></p>
+
+            <h1 class="topic-page__title" id="topic-title">
+                Загрузка темы...
+            </h1>
+
+            <p id="topic-status" aria-live="polite"></p>
+
+        </div>
+    </main>
+
+    <!-- Подвал -->
+
+    <footer class="site-footer">
+        <div class="container site-footer__inner">
+            <p class="site-footer__copyright">
+                Учебный проект · Вероятность и статистика · 8 класс
+            </p>
+
+            <a class="site-footer__link" href="#top">Наверх ↑</a>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/topic.js"></script>
+
+</body>
+</html>
