@@ -26,7 +26,8 @@ async function showTopic() {
 
         document.title = topic.title + ' — Вероятность и статистика';
 
-        status.textContent = 'Учебные материалы готовятся.';
+        status.textContent = '';
+        document.getElementById('lesson-content').hidden = false;
 
     } catch (error) {
         title.textContent = 'Ошибка загрузки';
