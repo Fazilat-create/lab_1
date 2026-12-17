@@ -241,10 +241,26 @@
 
 /* Список тем */
 
-.course-topics__list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.course-topics__link {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.course-topics__link:hover {
+    color: var(--accent-dark);
+}
+
+.course-topics__list li {
+    transition: background-color 0.2s;
+}
+
+.course-topics__list li:hover {
+    background: var(--peach-soft);
 }
 
 .course-topics__list li {
