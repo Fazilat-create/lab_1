@@ -6,6 +6,7 @@ let selectedQuarter = null;
 const panel = document.getElementById('course-topics');
 const cards = document.querySelectorAll('.quarter-card');
 const grid = document.querySelector('.courses__grid');
+const mobileScreen = window.matchMedia('(max-width: 600px)');
 
 const search = document.getElementById('topics-search');
 const sort = document.getElementById('topics-sort');
@@ -65,7 +66,7 @@ cards.forEach(card => {
 search.addEventListener('input', renderTopics);
 sort.addEventListener('change', renderTopics);
 refresh.addEventListener('click', refreshTopics);
-
+mobileScreen.addEventListener('change', renderTopics);
 
 // Подготовка текста для поиска
 
@@ -73,7 +74,19 @@ function normalize(text) {
     return text.toLowerCase().replace(/ё/g, 'е').trim();
 }
 
+// Расположение оглавления
 
+function positionTopics(query) {
+    if (mobileScreen.matches && query === '' && selectedQuarter !== null) {
+        const card = document.querySelector(
+            '.quarter-card[data-quarter="' + selectedQuarter + '"]'
+        );
+
+        card.after(panel);
+    } else {
+        grid.after(panel);
+    }
+}
 // Отображение тем
 
 function renderTopics() {
@@ -84,6 +97,7 @@ function renderTopics() {
 
     grid.hidden = query !== '';
     panel.hidden = query === '' && selectedQuarter === null;
+    positionTopics(query);
 
     // Выделяем выбранную четверть
 
