@@ -160,8 +160,12 @@ function renderTopics() {
 
     filtered.forEach(topic => {
         const item = document.createElement('li');
-        const content = document.createElement('span');
+        const content = document.createElement('a');
+    
         item.dataset.number = topic.quarter + '.' + topic.position;
+    
+        content.className = 'course-topics__link';
+        content.href = 'topic.html?id=' + topic.id;
 
         if (query !== '') {
             const label = document.createElement('small');
