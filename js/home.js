@@ -92,8 +92,7 @@ function positionTopics(query) {
 function renderTopics() {
     const query = normalize(search.value);
     sortControl.hidden = query === '';
-    item.className = 'course-topics__item';
-
+    
     // При поиске скрываем карточки четвертей
 
     grid.hidden = query !== '';
@@ -163,6 +162,7 @@ function renderTopics() {
         const item = document.createElement('li');
         const content = document.createElement('a');
     
+        item.className = 'course-topics__item';
         item.dataset.number = topic.quarter + '.' + topic.position;
     
         content.className = 'course-topics__link';
