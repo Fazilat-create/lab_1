@@ -219,7 +219,7 @@
     margin-bottom: 16px;
 }
 
-#topics-status {
+.course-topics__status {
     margin: 0;
     color: var(--muted);
     font-size: 14px;
@@ -253,18 +253,19 @@
     list-style: none;
 }
 
-.course-topics__list li {
+.course-topics__item {
     display: flex;
     align-items: center;
     gap: 14px;
     padding: 14px 12px;
     border-radius: 10px;
     transition: background-color 0.25s ease;
+    position: relative;
 }
 
 /* Нумерация тем */
 
-.course-topics__list li::before {
+.course-topics__item::before {
     content: attr(data-number);
     flex-shrink: 0;
     width: 32px;
@@ -286,9 +287,15 @@
     transition: color 0.25s ease;
 }
 
+.course-topics__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+}
+
 /* Стрелка перехода */
 
-.course-topics__list li::after {
+.course-topics__item::after {
     content: "›";
     color: var(--accent-dark);
     font-size: 22px;
@@ -297,12 +304,12 @@
 
 /* Подсветка при наведении */
 
-.course-topics__list li:hover,
-.course-topics__list li:focus-within {
+.course-topics__item:hover,
+.course-topics__item:focus-within {
     background: var(--peach-soft);
 }
 
-.course-topics__link:hover {
+.course-topics__item:hover {
     color: var(--accent-dark);
 }
 
