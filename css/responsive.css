@@ -96,7 +96,7 @@
         font-size: 20px;
     }
 
-    .course-topics__list li {
+    .course-topics__item {
         gap: 12px;
         align-items: flex-start;
     }
