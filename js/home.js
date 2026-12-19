@@ -92,6 +92,7 @@ function positionTopics(query) {
 function renderTopics() {
     const query = normalize(search.value);
     sortControl.hidden = query === '';
+    item.className = 'course-topics__item';
 
     // При поиске скрываем карточки четвертей
 
