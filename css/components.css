@@ -345,12 +345,12 @@
     border-radius: 16px;
 }
 
-.lesson-section h2 {
+.lesson-section__title {
     margin: 0 0 12px;
     font-size: 24px;
 }
 
-.lesson-section p:not(.eyebrow) {
+.lesson-section__description(.eyebrow) {
     color: var(--muted);
 }
 
