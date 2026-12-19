@@ -134,7 +134,7 @@
 
 .courses__controls {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: stretch;
     gap: 12px;
     margin-bottom: 10px;
@@ -151,7 +151,7 @@
 }
 
 .courses__search {
-    flex: 1 1 240px;
+    flex: 1 1 0;
     min-width: 0;
     color: var(--text);
 }
@@ -166,8 +166,14 @@
 }
 
 .courses__refresh {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 46px;
+    padding: 0;
     color: var(--accent-dark);
-    font-weight: 600;
+    font-size: 26px;
+    line-height: 1;
     cursor: pointer;
 }
 
