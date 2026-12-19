@@ -33,6 +33,10 @@
 
     /* Шапка и навигация */
 
+    html {
+        scroll-padding-top: 150px;
+    }
+
     .site-header__inner {
         justify-content: center;
         padding: 12px 16px;
