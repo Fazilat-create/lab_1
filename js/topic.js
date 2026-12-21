@@ -17,12 +17,12 @@ async function showTopic() {
             return;
         }
         console.log(topic);
-        title.textContent = topic.title;
+        title.textContent = topic[0].title;
 
-        number.textContent = topic.quarter + ' четверть · Тема ' +
-            topic.quarter + '.' + topic.position;
+        number.textContent = topic[0].quarter + ' четверть · Тема ' +
+            topic[0].quarter + '.' + topic[0].position;
 
-        document.title = topic.title + ' — Вероятность и статистика';
+        document.title = topic[0].title + ' — Вероятность и статистика';
 
         status.textContent = '';
         document.getElementById('lesson-content').hidden = false;
