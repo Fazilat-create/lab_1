@@ -16,7 +16,7 @@ async function showTopic() {
             status.textContent = 'Выбери тему в оглавлении учебника.';
             return;
         }
-
+        console.log(topic);
         title.textContent = topic.title;
 
         number.textContent = topic.quarter + ' четверть · Тема ' +
