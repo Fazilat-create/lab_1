@@ -15,3 +15,18 @@ async function loadTopics() {
 
     return response.json();
 }
+
+async function loadTopicsid(id) {
+    const response = await fetch(API_URL + 'topics?id = ${id]', {
+        cache: 'no-store',
+        headers: {
+            apikey: API_KEY
+        }
+    });
+
+    if (!response.ok) {
+        throw new Error('Не удалось загрузить тему');
+    }
+
+    return response.json();
+}
