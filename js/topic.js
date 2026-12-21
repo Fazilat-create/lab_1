@@ -9,7 +9,7 @@ async function showTopic() {
     const status = document.getElementById('topic-status');
 
     try {
-        const topic = await loadTopicsId(topicId);
+        let topic = await loadTopicsId(topicId);
 
         if (!topic) {
             title.textContent = 'Тема не найдена';
