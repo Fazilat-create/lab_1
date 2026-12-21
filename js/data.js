@@ -17,7 +17,7 @@ async function loadTopics() {
 }
 
 async function loadTopicsid(id) {
-    const response = await fetch(API_URL + 'topics?id = ${id}', {
+    const response = await fetch(API_URL + 'topics?${id}', {
         cache: 'no-store',
         headers: {
             apikey: API_KEY
