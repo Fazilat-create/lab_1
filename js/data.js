@@ -17,19 +17,16 @@ async function loadTopics() {
 }
 
 async function loadTopicsId(id) {
-  const url = `${API_URL}topics?id=${id}`;
+      const response = await fetch(API_URL + 'topics?${id}`, {
+        cache: 'no-store',
+        headers: {
+            apikey: API_KEY
+            }
+    });
 
-  const response = await fetch(url, {
-    cache: 'no-store',
-    headers: {
-      'apikey': API_KEY
+    if (!response.ok) {
+        throw new Error('Не удалось загрузить тему');
     }
-  });
 
-  if (!response.ok) {
-    throw new Error(`Ошибка HTTP: ${response.status}`);
-  }
-
-  const data = await response.json();
-  return data;
+    return response.json();
 }
