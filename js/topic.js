@@ -7,16 +7,15 @@ async function showTopic() {
     const title = document.getElementById('topic-title');
     const number = document.getElementById('topic-number');
     const status = document.getElementById('topic-status');
-    let topic ="";
     try {
-        topic = await loadTopicsId(topicId);
-
+        let topic = await loadTopicsId(topicId);
+        console.log(topic);
         if (!topic) {
             title.textContent = 'Тема не найдена';
             status.textContent = 'Выбери тему в оглавлении учебника.';
             return;
         }
-        console.log(topic);
+        
         title.textContent = topic[0].title;
 
         number.textContent = topic[0].quarter + ' четверть · Тема ' +
