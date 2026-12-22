@@ -8,20 +8,21 @@ async function showTopic() {
     const number = document.getElementById('topic-number');
     const status = document.getElementById('topic-status');
     try {
-        let topic = await loadTopicsId(topicId);
-        console.log(topic);
+        let topics = await loadTopicsId(topicId);
+        const topic = topics[0];
+        
         if (!topic) {
             title.textContent = 'Тема не найдена';
             status.textContent = 'Выбери тему в оглавлении учебника.';
             return;
         }
         
-        title.textContent = topic[0].title;
+        title.textContent = topic.title;
 
-        number.textContent = topic[0].quarter + ' четверть · Тема ' +
-            topic[0].quarter + '.' + topic[0].position;
+        number.textContent = topic.quarter + ' четверть · Тема ' +
+            topic.quarter + '.' + topic.position;
 
-        document.title = topic[0].title + ' — Вероятность и статистика';
+        document.title = topic.title + ' — Вероятность и статистика';
 
         status.textContent = '';
         document.getElementById('lesson-content').hidden = false;
